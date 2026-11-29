@@ -1,7 +1,7 @@
 /**
  * Auto-Generated Publications Dataset for Prof. Yogita Bansal & DDSL
  * Google Scholar ID: kxIxyF8AAAAJ
- * Auto-updated on: 2026-11-27 07:19:31
+ * Auto-updated on: 2026-11-29 06:14:14
  */
 
 window.LAB_PUBLICATIONS = [
@@ -176,6 +176,16 @@ window.LAB_PUBLICATIONS = [
     "id": 17
   },
   {
+    "title": "Design, synthesis and evaluation of benzimidazole hybrids to inhibit acetylcholinesterase and COX for treatment of Alzheimer’s disease",
+    "authors": "S Kaur, R Minhas, S Mishra, B Kaur, Y Bansal, G Bansal",
+    "journal": "Central Nervous System Agents in Medicinal ChemistryChemistry-Central …",
+    "year": 2022,
+    "citations": 5,
+    "link": "https://doi.org/10.2174/1871524922666220428134001",
+    "doi": "10.2174/1871524922666220428134001",
+    "id": 18
+  },
+  {
     "title": "INOS inhibitors: benzimidazole-coumarin derivatives to combat inflammation",
     "authors": "R Minhas, Y Bansal",
     "journal": "European Journal of Chemistry 13 (3), 307-318",
@@ -183,16 +193,6 @@ window.LAB_PUBLICATIONS = [
     "citations": 4,
     "link": "https://doi.org/10.5155/eurjchem.13.3.307-318.2282",
     "doi": "10.5155/eurjchem.13.3.307-318.2282",
-    "id": 18
-  },
-  {
-    "title": "Design, synthesis and evaluation of benzimidazole hybrids to inhibit acetylcholinesterase and COX for treatment of Alzheimer’s disease",
-    "authors": "S Kaur, R Minhas, S Mishra, B Kaur, Y Bansal, G Bansal",
-    "journal": "Central Nervous System Agents in Medicinal ChemistryChemistry-Central …",
-    "year": 2022,
-    "citations": 4,
-    "link": "https://doi.org/10.2174/1871524922666220428134001",
-    "doi": "10.2174/1871524922666220428134001",
     "id": 19
   },
   {
@@ -210,7 +210,7 @@ window.LAB_PUBLICATIONS = [
     "authors": "NF Bhatt, RC Gupta, Y Bansal",
     "journal": "JPC–Journal of Planar Chromatography–Modern TLC 34 (2), 173-181",
     "year": 2021,
-    "citations": 3,
+    "citations": 4,
     "link": "https://doi.org/10.1007/s00764-021-00101-z",
     "doi": "10.1007/s00764-021-00101-z",
     "id": 21
@@ -240,7 +240,7 @@ window.LAB_PUBLICATIONS = [
     "authors": "R Minhas, Y Bansal, G Bansal",
     "journal": "Medicinal Research Reviews 40 (3), 823-855",
     "year": 2020,
-    "citations": 194,
+    "citations": 195,
     "link": "https://doi.org/10.1002/med.21636",
     "doi": "10.1002/med.21636",
     "id": 24
