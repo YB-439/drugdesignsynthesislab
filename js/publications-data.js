@@ -1,7 +1,7 @@
 /**
  * Auto-Generated Publications Dataset for Prof. Yogita Bansal & DDSL
  * Google Scholar ID: kxIxyF8AAAAJ
- * Auto-updated on: 2026-12-02 20:39:49
+ * Auto-updated on: 2026-12-07 21:26:28
  */
 
 window.LAB_PUBLICATIONS = [
@@ -10,7 +10,7 @@ window.LAB_PUBLICATIONS = [
     "authors": "N Kaur, S Gupta, G Bansal, Y Bansal",
     "journal": "Molecular Diversity, 1-39",
     "year": 2026,
-    "citations": 3,
+    "citations": 4,
     "link": "https://doi.org/10.1007/s11030-026-11546-x",
     "doi": "10.1007/s11030-026-11546-x",
     "id": 1
@@ -50,7 +50,7 @@ window.LAB_PUBLICATIONS = [
     "authors": "M Kashyap, S Gupta, Y Bansal, G Bansal",
     "journal": "Discover Chemistry 2 (1), 111",
     "year": 2025,
-    "citations": 10,
+    "citations": 11,
     "link": "https://doi.org/10.1007/s44371-025-00173-4",
     "doi": "10.1007/s44371-025-00173-4",
     "id": 5
@@ -240,7 +240,7 @@ window.LAB_PUBLICATIONS = [
     "authors": "R Minhas, Y Bansal, G Bansal",
     "journal": "Medicinal Research Reviews 40 (3), 823-855",
     "year": 2020,
-    "citations": 195,
+    "citations": 194,
     "link": "https://doi.org/10.1002/med.21636",
     "doi": "10.1002/med.21636",
     "id": 24
@@ -440,7 +440,7 @@ window.LAB_PUBLICATIONS = [
     "authors": "S Sandhu, Y Bansal, O Silakari, G Bansal",
     "journal": "Bioorganic & medicinal chemistry 22 (15), 3806-3814",
     "year": 2014,
-    "citations": 383,
+    "citations": 384,
     "link": "https://doi.org/10.1016/j.bmc.2014.05.032",
     "doi": "10.1016/j.bmc.2014.05.032",
     "id": 44
@@ -450,7 +450,7 @@ window.LAB_PUBLICATIONS = [
     "authors": "Y Bansal, O Silakari",
     "journal": "European Journal of Medicinal Chemistry 76, 31-42",
     "year": 2014,
-    "citations": 300,
+    "citations": 301,
     "link": "https://doi.org/10.1016/j.ejmech.2014.01.060",
     "doi": "10.1016/j.ejmech.2014.01.060",
     "id": 45
@@ -510,7 +510,7 @@ window.LAB_PUBLICATIONS = [
     "authors": "Y Bansal, P Sethi, G Bansal",
     "journal": "Medicinal Chemistry Research 22 (7), 3049-3060",
     "year": 2013,
-    "citations": 403,
+    "citations": 404,
     "link": "https://doi.org/10.1007/s00044-012-0321-6",
     "doi": "10.1007/s00044-012-0321-6",
     "id": 51
@@ -540,7 +540,7 @@ window.LAB_PUBLICATIONS = [
     "authors": "Y Bansal, O Silakari",
     "journal": "Bioorganic & medicinal chemistry 20 (21), 6208-6236",
     "year": 2012,
-    "citations": 1126,
+    "citations": 1130,
     "link": "https://doi.org/10.1016/j.bmc.2012.09.013",
     "doi": "10.1016/j.bmc.2012.09.013",
     "id": 54
@@ -610,7 +610,7 @@ window.LAB_PUBLICATIONS = [
     "authors": "N Kaur, A Kaur, Y Bansal, DI Shah, G Bansal, M Singh",
     "journal": "Bioorganic & medicinal chemistry 16 (24), 10210-10215",
     "year": 2008,
-    "citations": 56,
+    "citations": 57,
     "link": "https://doi.org/10.1016/j.bmc.2008.10.056",
     "doi": "10.1016/j.bmc.2008.10.056",
     "id": 61
@@ -620,7 +620,7 @@ window.LAB_PUBLICATIONS = [
     "authors": "A Bali, Y Bansal, M Sugumaran, JS Saggu, P Balakumar, G Kaur, ...",
     "journal": "Bioorganic & medicinal chemistry letters 15 (17), 3962-3965",
     "year": 2005,
-    "citations": 89,
+    "citations": 90,
     "link": "https://doi.org/10.1016/j.bmcl.2005.05.054",
     "doi": "10.1016/j.bmcl.2005.05.054",
     "id": 62

@@ -177,12 +177,12 @@
                 <div class="text-[10px] font-mono uppercase tracking-wider text-slate-500 font-semibold flex items-center gap-1.5">
                   <i data-lucide="quote" class="w-3.5 h-3.5 text-teal-700"></i> Total Citations
                 </div>
-                <div class="text-2xl sm:text-3xl font-extrabold text-slate-900 font-serif" id="stat-cites-all">4,366</div>
+                <div class="text-2xl sm:text-3xl font-extrabold text-slate-900 font-serif" id="stat-cites-all">4,410</div>
                 <div class="text-[11px] text-slate-500">Global academic citations</div>
               </div>
               <div class="text-right">
                 <span class="inline-block px-2.5 py-1 rounded-lg text-xs font-mono font-bold bg-teal-100 text-teal-900 border border-teal-200" id="stat-cites-recent">
-                  2,486
+                  2,530
                 </span>
                 <div class="text-[10px] text-slate-500 font-mono mt-1">Since 2021</div>
               </div>
@@ -195,11 +195,11 @@
                   <i data-lucide="award" class="w-3.5 h-3.5 text-teal-700"></i> h-index
                 </div>
                 <div class="text-2xl sm:text-3xl font-extrabold text-slate-900 font-serif" id="stat-h-all">23</div>
-                <div class="text-[11px] text-slate-500">23 papers with &ge;23 cites</div>
+                <div class="text-[11px] text-slate-500" id="stat-h-desc">23 papers with &ge;23 cites</div>
               </div>
               <div class="text-right">
                 <span class="inline-block px-2.5 py-1 rounded-lg text-xs font-mono font-bold bg-teal-100 text-teal-900 border border-teal-200" id="stat-h-recent">
-                  18
+                  19
                 </span>
                 <div class="text-[10px] text-slate-500 font-mono mt-1">Since 2021</div>
               </div>
@@ -211,12 +211,12 @@
                 <div class="text-[10px] font-mono uppercase tracking-wider text-slate-500 font-semibold flex items-center gap-1.5">
                   <i data-lucide="bookmark" class="w-3.5 h-3.5 text-teal-700"></i> i10-index
                 </div>
-                <div class="text-2xl sm:text-3xl font-extrabold text-slate-900 font-serif" id="stat-i10-all">33</div>
-                <div class="text-[11px] text-slate-500">33 papers with &ge;10 cites</div>
+                <div class="text-2xl sm:text-3xl font-extrabold text-slate-900 font-serif" id="stat-i10-all">34</div>
+                <div class="text-[11px] text-slate-500" id="stat-i10-desc">34 papers with &ge;10 cites</div>
               </div>
               <div class="text-right">
                 <span class="inline-block px-2.5 py-1 rounded-lg text-xs font-mono font-bold bg-teal-100 text-teal-900 border border-teal-200" id="stat-i10-recent">
-                  28
+                  29
                 </span>
                 <div class="text-[10px] text-slate-500 font-mono mt-1">Since 2021</div>
               </div>
@@ -228,7 +228,7 @@
           <div class="lg:col-span-8 space-y-3">
             <div class="flex items-center justify-between gap-2">
               <h3 class="text-xs font-bold font-mono uppercase tracking-wider text-slate-700 flex items-center gap-1.5">
-                <i data-lucide="trending-up" class="w-3.5 h-3.5 text-teal-700"></i> Citation Velocity & Trajectory (2022 &ndash; 2026)
+                <i data-lucide="trending-up" class="w-3.5 h-3.5 text-teal-700"></i> <span id="scholar-chart-title">Citation Velocity & Trajectory (2022 &ndash; 2026)</span>
               </h3>
             </div>
 
@@ -237,7 +237,7 @@
               
               <!-- Responsive SVG Spline Chart Container -->
               <div class="w-full">
-                <svg viewBox="0 0 540 215" class="w-full h-auto overflow-visible select-none" xmlns="http://www.w3.org/2000/svg">
+                <svg id="scholar-chart-svg" viewBox="0 0 540 215" class="w-full h-auto overflow-visible select-none" xmlns="http://www.w3.org/2000/svg">
                   <defs>
                     <!-- Gradient for area fill under curve -->
                     <linearGradient id="scholarAreaGradient" x1="0" y1="0" x2="0" y2="1">
@@ -255,70 +255,70 @@
                   <!-- Horizontal Grid Lines (Reference levels) -->
                   <!-- 450 citations (y = 40) -->
                   <line x1="45" y1="40" x2="495" y2="40" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3" />
-                  <text x="502" y="44" font-family="monospace" font-size="9" fill="#94a3b8" text-anchor="start">450</text>
+                  <text id="scholar-grid-top" x="502" y="44" font-family="monospace" font-size="9" fill="#94a3b8" text-anchor="start">450</text>
 
                   <!-- 300 citations (y = 82) -->
                   <line x1="45" y1="82" x2="495" y2="82" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3" />
-                  <text x="502" y="86" font-family="monospace" font-size="9" fill="#94a3b8" text-anchor="start">300</text>
+                  <text id="scholar-grid-mid1" x="502" y="86" font-family="monospace" font-size="9" fill="#94a3b8" text-anchor="start">300</text>
 
                   <!-- 150 citations (y = 124) -->
                   <line x1="45" y1="124" x2="495" y2="124" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3" />
-                  <text x="502" y="128" font-family="monospace" font-size="9" fill="#94a3b8" text-anchor="start">150</text>
+                  <text id="scholar-grid-mid2" x="502" y="128" font-family="monospace" font-size="9" fill="#94a3b8" text-anchor="start">150</text>
 
                   <!-- Baseline 0 (y = 168) -->
                   <line x1="45" y1="168" x2="495" y2="168" stroke="#cbd5e1" stroke-width="1.2" />
                   <text x="502" y="172" font-family="monospace" font-size="9" fill="#94a3b8" text-anchor="start">0</text>
 
                   <!-- 1. Shaded Gradient Area under Curve -->
-                  <path d="M 55 47.4 C 92 47.4, 128 42.9, 165 42.9 C 202 42.9, 238 45.4, 275 45.4 C 312 45.4, 348 42.1, 385 42.1 C 418 42.1, 452 64.9, 485 64.9 L 485 168 L 55 168 Z" 
+                  <path id="scholar-area-path" d="M 55 47.4 C 92 47.4, 128 42.9, 165 42.9 C 202 42.9, 238 45.4, 275 45.4 C 312 45.4, 348 42.1, 385 42.1 C 418 42.1, 452 64.9, 485 64.9 L 485 168 L 55 168 Z" 
                         fill="url(#scholarAreaGradient)" />
 
                   <!-- 2. Solid Smooth Spline Curve (2022 to 2026) -->
-                  <path d="M 55 47.4 C 92 47.4, 128 42.9, 165 42.9 C 202 42.9, 238 45.4, 275 45.4 C 312 45.4, 348 42.1, 385 42.1 C 418 42.1, 452 64.9, 485 64.9" 
+                  <path id="scholar-line-path" d="M 55 47.4 C 92 47.4, 128 42.9, 165 42.9 C 202 42.9, 238 45.4, 275 45.4 C 312 45.4, 348 42.1, 385 42.1 C 418 42.1, 452 64.9, 485 64.9" 
                         fill="none" stroke="#0f766e" stroke-width="3.5" stroke-linecap="round" />
 
                   <!-- 3. Data Point Nodes & Floating Pills -->
-                  <!-- 2022 Point (x = 55, y = 47.4): 420 citations -->
-                  <g class="transition-transform hover:scale-105 origin-center">
+                  <!-- 2022 Point -->
+                  <g id="scholar-node-0" class="transition-transform hover:scale-105 origin-center">
                     <rect x="33" y="15" width="44" height="20" rx="5" fill="#0f172a" filter="url(#badgeShadow)" />
                     <text x="55" y="29" font-family="monospace" font-size="10.5" font-weight="bold" fill="#ffffff" text-anchor="middle">420</text>
                     <circle cx="55" cy="47.4" r="5" fill="#ffffff" stroke="#0f766e" stroke-width="3" />
                   </g>
 
-                  <!-- 2023 Point (x = 165, y = 42.9): 436 citations -->
-                  <g class="transition-transform hover:scale-105 origin-center">
+                  <!-- 2023 Point -->
+                  <g id="scholar-node-1" class="transition-transform hover:scale-105 origin-center">
                     <rect x="143" y="11" width="44" height="20" rx="5" fill="#0f172a" filter="url(#badgeShadow)" />
                     <text x="165" y="25" font-family="monospace" font-size="10.5" font-weight="bold" fill="#ffffff" text-anchor="middle">436</text>
                     <circle cx="165" cy="42.9" r="5" fill="#ffffff" stroke="#0f766e" stroke-width="3" />
                   </g>
 
-                  <!-- 2024 Point (x = 275, y = 45.4): 427 citations -->
-                  <g class="transition-transform hover:scale-105 origin-center">
+                  <!-- 2024 Point -->
+                  <g id="scholar-node-2" class="transition-transform hover:scale-105 origin-center">
                     <rect x="253" y="13" width="44" height="20" rx="5" fill="#0f172a" filter="url(#badgeShadow)" />
                     <text x="275" y="27" font-family="monospace" font-size="10.5" font-weight="bold" fill="#ffffff" text-anchor="middle">427</text>
                     <circle cx="275" cy="45.4" r="5" fill="#ffffff" stroke="#0f766e" stroke-width="3" />
                   </g>
 
-                  <!-- 2025 Point (x = 385, y = 42.1): 439 citations -->
-                  <g class="transition-transform hover:scale-105 origin-center">
+                  <!-- 2025 Point -->
+                  <g id="scholar-node-3" class="transition-transform hover:scale-105 origin-center">
                     <rect x="363" y="10" width="44" height="20" rx="5" fill="#0f172a" filter="url(#badgeShadow)" />
                     <text x="385" y="24" font-family="monospace" font-size="10.5" font-weight="bold" fill="#ffffff" text-anchor="middle">439</text>
                     <circle cx="385" cy="42.1" r="5" fill="#ffffff" stroke="#0f766e" stroke-width="3" />
                   </g>
 
-                  <!-- 2026 Point (x = 485, y = 64.9): 361 citations -->
-                  <g class="transition-transform hover:scale-105 origin-center">
+                  <!-- 2026 Point -->
+                  <g id="scholar-node-4" class="transition-transform hover:scale-105 origin-center">
                     <rect x="463" y="32.5" width="44" height="20" rx="5" fill="#0f172a" filter="url(#badgeShadow)" />
                     <text x="485" y="46.5" font-family="monospace" font-size="10.5" font-weight="bold" fill="#ffffff" text-anchor="middle">361</text>
                     <circle cx="485" cy="64.9" r="5" fill="#ffffff" stroke="#0f766e" stroke-width="3" />
                   </g>
 
                   <!-- 4. X-Axis Labels (Years) -->
-                  <text x="55" y="190" font-family="monospace" font-size="11" font-weight="600" fill="#64748b" text-anchor="middle">2022</text>
-                  <text x="165" y="190" font-family="monospace" font-size="11" font-weight="600" fill="#64748b" text-anchor="middle">2023</text>
-                  <text x="275" y="190" font-family="monospace" font-size="11" font-weight="600" fill="#64748b" text-anchor="middle">2024</text>
-                  <text x="385" y="190" font-family="monospace" font-size="11" font-weight="600" fill="#64748b" text-anchor="middle">2025</text>
-                  <text x="485" y="190" font-family="monospace" font-size="11" font-weight="600" fill="#64748b" text-anchor="middle">2026</text>
+                  <text x="55" y="190" font-family="monospace" font-size="11" font-weight="600" fill="#64748b" id="scholar-year-0" text-anchor="middle">2022</text>
+                  <text x="165" y="190" font-family="monospace" font-size="11" font-weight="600" fill="#64748b" id="scholar-year-1" text-anchor="middle">2023</text>
+                  <text x="275" y="190" font-family="monospace" font-size="11" font-weight="600" fill="#64748b" id="scholar-year-2" text-anchor="middle">2024</text>
+                  <text x="385" y="190" font-family="monospace" font-size="11" font-weight="600" fill="#64748b" id="scholar-year-3" text-anchor="middle">2025</text>
+                  <text x="485" y="190" font-family="monospace" font-size="11" font-weight="600" fill="#64748b" id="scholar-year-4" text-anchor="middle">2026</text>
                 </svg>
               </div>
             </div>

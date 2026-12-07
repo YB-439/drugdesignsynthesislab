@@ -1,15 +1,15 @@
 {
   "scholar_id": "kxIxyF8AAAAJ",
   "profile_url": "https://scholar.google.com/citations?user=kxIxyF8AAAAJ&hl=en",
-  "last_updated": "2026-12-02 20:39:48",
+  "last_updated": "2026-12-07 21:26:21",
   "table": {
     "citations": {
-      "all": 4400,
-      "since_recent": 2521
+      "all": 4410,
+      "since_recent": 2530
     },
     "h_index": {
       "all": 23,
-      "since_recent": 18
+      "since_recent": 19
     },
     "i10_index": {
       "all": 34,
@@ -19,7 +19,7 @@
   "history": [
     {
       "year": 2022,
-      "citations": 419,
+      "citations": 418,
       "is_current": false
     },
     {
@@ -29,17 +29,17 @@
     },
     {
       "year": 2024,
-      "citations": 428,
+      "citations": 429,
       "is_current": false
     },
     {
       "year": 2025,
-      "citations": 437,
+      "citations": 436,
       "is_current": false
     },
     {
       "year": 2026,
-      "citations": 396,
+      "citations": 405,
       "is_current": true
     }
   ]

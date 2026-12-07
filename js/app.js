@@ -249,7 +249,7 @@ function initScholarMetrics() {
   const statCites = document.getElementById('stat-cites-all');
   if (!statCites) return;
 
-  fetch('data/scholar-metrics.json')
+  fetch(`data/scholar-metrics.json?t=${Date.now()}`, { cache: 'no-store' })
     .then(res => {
       if (!res.ok) throw new Error('Data file unavailable');
       return res.json();
@@ -263,15 +263,81 @@ function initScholarMetrics() {
         const cRec = document.getElementById('stat-cites-recent');
         const hAll = document.getElementById('stat-h-all');
         const hRec = document.getElementById('stat-h-recent');
+        const hDesc = document.getElementById('stat-h-desc');
         const iAll = document.getElementById('stat-i10-all');
         const iRec = document.getElementById('stat-i10-recent');
+        const iDesc = document.getElementById('stat-i10-desc');
 
         if (cAll && data.table.citations?.all) cAll.textContent = data.table.citations.all.toLocaleString();
         if (cRec && data.table.citations?.since_recent) cRec.textContent = data.table.citations.since_recent.toLocaleString();
-        if (hAll && data.table.h_index?.all) hAll.textContent = data.table.h_index.all;
+        if (hAll && data.table.h_index?.all) {
+          hAll.textContent = data.table.h_index.all;
+          if (hDesc) hDesc.textContent = `${data.table.h_index.all} papers with ≥${data.table.h_index.all} cites`;
+        }
         if (hRec && data.table.h_index?.since_recent) hRec.textContent = data.table.h_index.since_recent;
-        if (iAll && data.table.i10_index?.all) iAll.textContent = data.table.i10_index.all;
+        if (iAll && data.table.i10_index?.all) {
+          iAll.textContent = data.table.i10_index.all;
+          if (iDesc) iDesc.textContent = `${data.table.i10_index.all} papers with ≥10 cites`;
+        }
         if (iRec && data.table.i10_index?.since_recent) iRec.textContent = data.table.i10_index.since_recent;
+      }
+
+      // Dynamically update Citation Velocity & Trajectory SVG Chart
+      if (Array.isArray(data.history) && data.history.length >= 5) {
+        const pts = data.history.slice(-5);
+        const xs = [55, 165, 275, 385, 485];
+        const maxVal = Math.max(...pts.map(p => Number(p.citations) || 0));
+        const maxScale = Math.max(450, Math.ceil(maxVal / 50) * 50);
+
+        const gTop = document.getElementById('scholar-grid-top');
+        const gMid1 = document.getElementById('scholar-grid-mid1');
+        const gMid2 = document.getElementById('scholar-grid-mid2');
+        if (gTop) gTop.textContent = maxScale;
+        if (gMid1) gMid1.textContent = Math.round((maxScale * 2) / 3);
+        if (gMid2) gMid2.textContent = Math.round(maxScale / 3);
+
+        const chartTitle = document.getElementById('scholar-chart-title');
+        if (chartTitle) {
+          chartTitle.textContent = `Citation Velocity & Trajectory (${pts[0].year} – ${pts[pts.length - 1].year})`;
+        }
+
+        const coords = pts.map((p, idx) => {
+          const val = Number(p.citations) || 0;
+          const y = 168 - (val / maxScale) * 128;
+          return { x: xs[idx], y: Number(y.toFixed(1)), val, year: p.year };
+        });
+
+        let lineD = `M ${coords[0].x} ${coords[0].y}`;
+        for (let i = 0; i < coords.length - 1; i++) {
+          const p0 = coords[i];
+          const p1 = coords[i + 1];
+          const mx = ((p0.x + p1.x) / 2).toFixed(1);
+          lineD += ` C ${mx} ${p0.y}, ${mx} ${p1.y}, ${p1.x} ${p1.y}`;
+        }
+        const areaD = `${lineD} L ${coords[coords.length - 1].x} 168 L ${coords[0].x} 168 Z`;
+
+        const areaPath = document.getElementById('scholar-area-path');
+        const linePath = document.getElementById('scholar-line-path');
+        if (areaPath) areaPath.setAttribute('d', areaD);
+        if (linePath) linePath.setAttribute('d', lineD);
+
+        coords.forEach((c, idx) => {
+          const node = document.getElementById(`scholar-node-${idx}`);
+          if (node) {
+            const rect = node.querySelector('rect');
+            const text = node.querySelector('text');
+            const circle = node.querySelector('circle');
+            const pillY = (c.y - 32).toFixed(1);
+            if (rect) rect.setAttribute('y', pillY);
+            if (text) {
+              text.setAttribute('y', (c.y - 18).toFixed(1));
+              text.textContent = c.val;
+            }
+            if (circle) circle.setAttribute('cy', c.y);
+          }
+          const yrLabel = document.getElementById(`scholar-year-${idx}`);
+          if (yrLabel) yrLabel.textContent = c.year;
+        });
       }
 
       const syncNote = document.getElementById('scholar-sync-note');
