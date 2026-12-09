@@ -1,7 +1,7 @@
 /**
  * Auto-Generated Publications Dataset for Prof. Yogita Bansal & DDSL
  * Google Scholar ID: kxIxyF8AAAAJ
- * Auto-updated on: 2026-12-07 21:26:28
+ * Auto-updated on: 2026-12-09 10:15:44
  */
 
 window.LAB_PUBLICATIONS = [
