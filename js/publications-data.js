@@ -1,7 +1,7 @@
 /**
  * Auto-Generated Publications Dataset for Prof. Yogita Bansal & DDSL
  * Google Scholar ID: kxIxyF8AAAAJ
- * Auto-updated on: 2026-12-09 10:15:44
+ * Auto-updated on: 2026-12-11 14:06:33
  */
 
 window.LAB_PUBLICATIONS = [
@@ -400,7 +400,7 @@ window.LAB_PUBLICATIONS = [
     "authors": "J Kaur, Y Bansal, G Bansal",
     "journal": "Indian J. Pharm. Educ. Res 50 (3), S161-S190",
     "year": 2016,
-    "citations": 13,
+    "citations": 14,
     "link": "https://doi.org/10.5530/ijper.50.3.28",
     "doi": "10.5530/ijper.50.3.28",
     "id": 40
@@ -540,7 +540,7 @@ window.LAB_PUBLICATIONS = [
     "authors": "Y Bansal, O Silakari",
     "journal": "Bioorganic & medicinal chemistry 20 (21), 6208-6236",
     "year": 2012,
-    "citations": 1130,
+    "citations": 1131,
     "link": "https://doi.org/10.1016/j.bmc.2012.09.013",
     "doi": "10.1016/j.bmc.2012.09.013",
     "id": 54
@@ -580,7 +580,7 @@ window.LAB_PUBLICATIONS = [
     "authors": "J Niazi, P Singh, Y Bansal, RK Goel",
     "journal": "Inflammopharmacology 17 (4), 239-244",
     "year": 2009,
-    "citations": 80,
+    "citations": 81,
     "link": "https://doi.org/10.1007/s10787-009-0010-3",
     "doi": "10.1007/s10787-009-0010-3",
     "id": 58
@@ -600,7 +600,7 @@ window.LAB_PUBLICATIONS = [
     "authors": "DI Shah, M Sharma, Y Bansal, G Bansal, M Singh",
     "journal": "European Journal of Medicinal Chemistry 43 (9), 1808-1812",
     "year": 2008,
-    "citations": 101,
+    "citations": 102,
     "link": "https://doi.org/10.1016/j.ejmech.2007.11.008",
     "doi": "10.1016/j.ejmech.2007.11.008",
     "id": 60
@@ -610,7 +610,7 @@ window.LAB_PUBLICATIONS = [
     "authors": "N Kaur, A Kaur, Y Bansal, DI Shah, G Bansal, M Singh",
     "journal": "Bioorganic & medicinal chemistry 16 (24), 10210-10215",
     "year": 2008,
-    "citations": 57,
+    "citations": 58,
     "link": "https://doi.org/10.1016/j.bmc.2008.10.056",
     "doi": "10.1016/j.bmc.2008.10.056",
     "id": 61
@@ -620,7 +620,7 @@ window.LAB_PUBLICATIONS = [
     "authors": "A Bali, Y Bansal, M Sugumaran, JS Saggu, P Balakumar, G Kaur, ...",
     "journal": "Bioorganic & medicinal chemistry letters 15 (17), 3962-3965",
     "year": 2005,
-    "citations": 90,
+    "citations": 91,
     "link": "https://doi.org/10.1016/j.bmcl.2005.05.054",
     "doi": "10.1016/j.bmcl.2005.05.054",
     "id": 62
