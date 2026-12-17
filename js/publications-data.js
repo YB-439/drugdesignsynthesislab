@@ -1,7 +1,7 @@
 /**
  * Auto-Generated Publications Dataset for Prof. Yogita Bansal & DDSL
  * Google Scholar ID: kxIxyF8AAAAJ
- * Auto-updated on: 2026-12-11 14:06:33
+ * Auto-updated on: 2026-12-17 05:01:05
  */
 
 window.LAB_PUBLICATIONS = [
@@ -58,7 +58,7 @@ window.LAB_PUBLICATIONS = [
   {
     "title": "Identification of structural fragments and field point-based design of novel p38α MAPK inhibitor: Integrating 2D and 3D-QSAR models with advanced in-silico techniques",
     "authors": "S Gupta, Y Bansal",
-    "journal": "Journal of Molecular Graphics and Modelling, 109246",
+    "journal": "Journal of Molecular Graphics and Modelling 143, 109246",
     "year": 2025,
     "citations": 5,
     "link": "https://doi.org/10.1016/j.jmgm.2025.109246",
@@ -70,7 +70,7 @@ window.LAB_PUBLICATIONS = [
     "authors": "NF Bhatt, RC Gupta, Y Bansal, S Gupta, V Singh",
     "journal": "Cytologia 90 (2), 109-117",
     "year": 2025,
-    "citations": 1,
+    "citations": 2,
     "link": "https://doi.org/10.1508/cytologia.90.109",
     "doi": "10.1508/cytologia.90.109",
     "id": 7
@@ -100,7 +100,7 @@ window.LAB_PUBLICATIONS = [
     "authors": "S Mishra, S Kaur, G Bansal, Y Bansal",
     "journal": "European Journal of Medicinal Chemistry Reports 12, 100180",
     "year": 2024,
-    "citations": 5,
+    "citations": 6,
     "link": "https://doi.org/10.1016/j.ejmcr.2024.100180",
     "doi": "10.1016/j.ejmcr.2024.100180",
     "id": 10
@@ -130,7 +130,7 @@ window.LAB_PUBLICATIONS = [
     "authors": "Y Bansal, N Kaur, G Bansal",
     "journal": "Fused Pyrimidine-Based Drug Discovery, 193-220",
     "year": 2023,
-    "citations": 4,
+    "citations": 5,
     "link": "https://doi.org/10.1016/b978-0-443-18616-5.00007-7",
     "doi": "10.1016/b978-0-443-18616-5.00007-7",
     "id": 13
@@ -160,7 +160,7 @@ window.LAB_PUBLICATIONS = [
     "authors": "S Kaur, Y Bansal",
     "journal": "Bioorganic Chemistry 121, 105670",
     "year": 2022,
-    "citations": 27,
+    "citations": 28,
     "link": "https://doi.org/10.1016/j.bioorg.2022.105670",
     "doi": "10.1016/j.bioorg.2022.105670",
     "id": 16
@@ -220,7 +220,7 @@ window.LAB_PUBLICATIONS = [
     "authors": "S Kaur, Y Bansal",
     "journal": "Journal of the Indian Chemical Society 98 (10), 100165",
     "year": 2021,
-    "citations": 1,
+    "citations": 2,
     "link": "https://doi.org/10.1016/j.jics.2021.100165",
     "doi": "10.1016/j.jics.2021.100165",
     "id": 22
@@ -230,7 +230,7 @@ window.LAB_PUBLICATIONS = [
     "authors": "S Kaur, Y Bansal, R Kumar, G Bansal",
     "journal": "Bioorganic & medicinal chemistry 28 (5), 115327",
     "year": 2020,
-    "citations": 598,
+    "citations": 601,
     "link": "https://doi.org/10.1016/j.bmc.2020.115327",
     "doi": "10.1016/j.bmc.2020.115327",
     "id": 23
@@ -340,7 +340,7 @@ window.LAB_PUBLICATIONS = [
     "authors": "P Sethi, Y Bansal, G Bansal",
     "journal": "Medicinal chemistry research 27 (1), 61-71",
     "year": 2018,
-    "citations": 60,
+    "citations": 61,
     "link": "https://doi.org/10.1007/s00044-017-2036-1",
     "doi": "10.1007/s00044-017-2036-1",
     "id": 34
@@ -460,7 +460,7 @@ window.LAB_PUBLICATIONS = [
     "authors": "RK Arora, N Kaur, Y Bansal, G Bansal",
     "journal": "Acta Pharmaceutica Sinica B 4 (5), 368-375",
     "year": 2014,
-    "citations": 192,
+    "citations": 193,
     "link": "https://doi.org/10.1016/j.apsb.2014.07.001",
     "doi": "10.1016/j.apsb.2014.07.001",
     "id": 46
@@ -540,7 +540,7 @@ window.LAB_PUBLICATIONS = [
     "authors": "Y Bansal, O Silakari",
     "journal": "Bioorganic & medicinal chemistry 20 (21), 6208-6236",
     "year": 2012,
-    "citations": 1131,
+    "citations": 1134,
     "link": "https://doi.org/10.1016/j.bmc.2012.09.013",
     "doi": "10.1016/j.bmc.2012.09.013",
     "id": 54
@@ -580,7 +580,7 @@ window.LAB_PUBLICATIONS = [
     "authors": "J Niazi, P Singh, Y Bansal, RK Goel",
     "journal": "Inflammopharmacology 17 (4), 239-244",
     "year": 2009,
-    "citations": 81,
+    "citations": 82,
     "link": "https://doi.org/10.1007/s10787-009-0010-3",
     "doi": "10.1007/s10787-009-0010-3",
     "id": 58
@@ -600,7 +600,7 @@ window.LAB_PUBLICATIONS = [
     "authors": "DI Shah, M Sharma, Y Bansal, G Bansal, M Singh",
     "journal": "European Journal of Medicinal Chemistry 43 (9), 1808-1812",
     "year": 2008,
-    "citations": 102,
+    "citations": 101,
     "link": "https://doi.org/10.1016/j.ejmech.2007.11.008",
     "doi": "10.1016/j.ejmech.2007.11.008",
     "id": 60
