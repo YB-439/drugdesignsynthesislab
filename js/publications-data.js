@@ -1,7 +1,7 @@
 /**
  * Auto-Generated Publications Dataset for Prof. Yogita Bansal & DDSL
  * Google Scholar ID: kxIxyF8AAAAJ
- * Auto-updated on: 2026-12-17 05:01:05
+ * Auto-updated on: 2026-12-20 04:03:11
  */
 
 window.LAB_PUBLICATIONS = [
@@ -230,7 +230,7 @@ window.LAB_PUBLICATIONS = [
     "authors": "S Kaur, Y Bansal, R Kumar, G Bansal",
     "journal": "Bioorganic & medicinal chemistry 28 (5), 115327",
     "year": 2020,
-    "citations": 601,
+    "citations": 602,
     "link": "https://doi.org/10.1016/j.bmc.2020.115327",
     "doi": "10.1016/j.bmc.2020.115327",
     "id": 23
@@ -240,7 +240,7 @@ window.LAB_PUBLICATIONS = [
     "authors": "R Minhas, Y Bansal, G Bansal",
     "journal": "Medicinal Research Reviews 40 (3), 823-855",
     "year": 2020,
-    "citations": 194,
+    "citations": 195,
     "link": "https://doi.org/10.1002/med.21636",
     "doi": "10.1002/med.21636",
     "id": 24
@@ -300,7 +300,7 @@ window.LAB_PUBLICATIONS = [
     "authors": "Y Bansal, M Kaur, G Bansal",
     "journal": "Mini Reviews in Medicinal Chemistry 19 (8), 624-646",
     "year": 2019,
-    "citations": 90,
+    "citations": 91,
     "link": "https://doi.org/10.2174/1389557517666171101104024",
     "doi": "10.2174/1389557517666171101104024",
     "id": 30
@@ -340,7 +340,7 @@ window.LAB_PUBLICATIONS = [
     "authors": "P Sethi, Y Bansal, G Bansal",
     "journal": "Medicinal chemistry research 27 (1), 61-71",
     "year": 2018,
-    "citations": 61,
+    "citations": 62,
     "link": "https://doi.org/10.1007/s00044-017-2036-1",
     "doi": "10.1007/s00044-017-2036-1",
     "id": 34
@@ -360,7 +360,7 @@ window.LAB_PUBLICATIONS = [
     "authors": "A Jain, J Kaur, Y Bansal, B Saini, G Bansal",
     "journal": "J. Adv. Pharm. Technol. Res 5, 1-19",
     "year": 2017,
-    "citations": 7,
+    "citations": 8,
     "link": "https://doi.org/10.15415/jptrm.2017.51001",
     "doi": "10.15415/jptrm.2017.51001",
     "id": 36
@@ -460,7 +460,7 @@ window.LAB_PUBLICATIONS = [
     "authors": "RK Arora, N Kaur, Y Bansal, G Bansal",
     "journal": "Acta Pharmaceutica Sinica B 4 (5), 368-375",
     "year": 2014,
-    "citations": 193,
+    "citations": 194,
     "link": "https://doi.org/10.1016/j.apsb.2014.07.001",
     "doi": "10.1016/j.apsb.2014.07.001",
     "id": 46
