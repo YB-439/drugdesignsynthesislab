@@ -1,7 +1,7 @@
 /**
  * Auto-Generated Publications Dataset for Prof. Yogita Bansal & DDSL
  * Google Scholar ID: kxIxyF8AAAAJ
- * Auto-updated on: 2026-12-20 04:03:11
+ * Auto-updated on: 2026-12-23 05:13:36
  */
 
 window.LAB_PUBLICATIONS = [
@@ -230,7 +230,7 @@ window.LAB_PUBLICATIONS = [
     "authors": "S Kaur, Y Bansal, R Kumar, G Bansal",
     "journal": "Bioorganic & medicinal chemistry 28 (5), 115327",
     "year": 2020,
-    "citations": 602,
+    "citations": 604,
     "link": "https://doi.org/10.1016/j.bmc.2020.115327",
     "doi": "10.1016/j.bmc.2020.115327",
     "id": 23
@@ -240,7 +240,7 @@ window.LAB_PUBLICATIONS = [
     "authors": "R Minhas, Y Bansal, G Bansal",
     "journal": "Medicinal Research Reviews 40 (3), 823-855",
     "year": 2020,
-    "citations": 195,
+    "citations": 196,
     "link": "https://doi.org/10.1002/med.21636",
     "doi": "10.1002/med.21636",
     "id": 24
@@ -460,7 +460,7 @@ window.LAB_PUBLICATIONS = [
     "authors": "RK Arora, N Kaur, Y Bansal, G Bansal",
     "journal": "Acta Pharmaceutica Sinica B 4 (5), 368-375",
     "year": 2014,
-    "citations": 194,
+    "citations": 195,
     "link": "https://doi.org/10.1016/j.apsb.2014.07.001",
     "doi": "10.1016/j.apsb.2014.07.001",
     "id": 46
@@ -540,7 +540,7 @@ window.LAB_PUBLICATIONS = [
     "authors": "Y Bansal, O Silakari",
     "journal": "Bioorganic & medicinal chemistry 20 (21), 6208-6236",
     "year": 2012,
-    "citations": 1134,
+    "citations": 1137,
     "link": "https://doi.org/10.1016/j.bmc.2012.09.013",
     "doi": "10.1016/j.bmc.2012.09.013",
     "id": 54
