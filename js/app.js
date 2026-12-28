@@ -591,8 +591,8 @@ window.handleNikPinSubmit = async function (e) {
   try {
     const pin = rawInput.trim();
     let isMatch = isAuthorizedLabPin(pin);
-    let downloadUrl = 'https://github.com/YB-439/drugdesignsynthesislab/releases/download/v1.0.0/NIK-Predict.exe';
-    const filename = 'NIK-Predict.exe';
+    let downloadUrl = 'https://github.com/YB-439/drugdesignsynthesislab/releases/download/v1.0.0/NIK-Predict_V1.exe';
+    const filename = 'NIK-Predict_V1.exe';
 
     if (!isMatch) {
       const enc = new TextEncoder();
@@ -600,7 +600,7 @@ window.handleNikPinSubmit = async function (e) {
       const key = new Uint8Array(hashBuffer);
 
       // Encrypted download URL payload (Symmetric stream cipher keyed with SHA-256 of authorized PIN: Saurabh1510NIK)
-      const cipherHex = '73df65cd474c73529568ba4a19365dc43aab53d123268d5a05347ed2bfbfc64c68c276d3470f32099a64bd4b1f3812c57ab419e4046aca0c4f347ecfbdb6ce467acf3ecb05586c53c22e806b277923d530a215eb1525dc1159';
+      const cipherHex = '73df65cd474c73529568ba4a19365dc43aab53d123268d5a05347ed2bfbfc64c68c276d3470f32099a64bd4b1f3812c57ab419e4046aca0c4f347ecfbdb6ce467acf3ecb05586c53c22e806b277923d530a215eb1554ef58127e62c5';
       const cipherBytes = new Uint8Array(cipherHex.match(/.{1,2}/g).map(byte => parseInt(byte, 16)));
       const decrypted = new Uint8Array(cipherBytes.length);
 
