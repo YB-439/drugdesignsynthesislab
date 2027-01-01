@@ -1,7 +1,7 @@
 /**
  * Auto-Generated Publications Dataset for Prof. Yogita Bansal & DDSL
  * Google Scholar ID: kxIxyF8AAAAJ
- * Auto-updated on: 2026-12-30 05:28:38
+ * Auto-updated on: 2027-01-01 05:51:02
  */
 
 window.LAB_PUBLICATIONS = [
@@ -40,7 +40,7 @@ window.LAB_PUBLICATIONS = [
     "authors": "N Kaur, S Gupta, J Pal, Y Bansal, G Bansal",
     "journal": "Computational biology and chemistry 116, 108371",
     "year": 2025,
-    "citations": 28,
+    "citations": 29,
     "link": "https://doi.org/10.1016/j.compbiolchem.2025.108371",
     "doi": "10.1016/j.compbiolchem.2025.108371",
     "id": 4
@@ -240,7 +240,7 @@ window.LAB_PUBLICATIONS = [
     "authors": "R Minhas, Y Bansal, G Bansal",
     "journal": "Medicinal Research Reviews 40 (3), 823-855",
     "year": 2020,
-    "citations": 197,
+    "citations": 196,
     "link": "https://doi.org/10.1002/med.21636",
     "doi": "10.1002/med.21636",
     "id": 24
@@ -540,7 +540,7 @@ window.LAB_PUBLICATIONS = [
     "authors": "Y Bansal, O Silakari",
     "journal": "Bioorganic & medicinal chemistry 20 (21), 6208-6236",
     "year": 2012,
-    "citations": 1139,
+    "citations": 1137,
     "link": "https://doi.org/10.1016/j.bmc.2012.09.013",
     "doi": "10.1016/j.bmc.2012.09.013",
     "id": 54
